@@ -7,7 +7,7 @@ Go to **Script menu > Board > Board** or use your shortcut (default: `ctrl + opt
 ## 4. Set up the photographer's name  
 ## 5. Click on "SAVE"  
 
-## 6. Check the settings of your board:  
+## 6. Check the settings of your board 
 
 ![Screenshot of the main interface](https://github.com/Igrekess/BOARD/blob/main/imgs/MainBoard_Colored.png)  
 
