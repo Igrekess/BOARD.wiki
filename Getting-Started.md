@@ -62,7 +62,7 @@
 ### 3. First Launch
 1. Open BOARD.app from your Applications folder of from capture one script menu
 3. BOARDing.app will be automatically created if it's not already here.
-2. Complete initial setup wizard
+2. Complete initial setup wizard if needed
 
 ## License Activation
 
