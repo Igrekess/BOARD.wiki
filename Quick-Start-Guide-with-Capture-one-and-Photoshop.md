@@ -1,110 +1,115 @@
 # Quick Start Guide
 
-## 1. Start **Capture One**
-## 2. Start **BOARD** 
-Script menu/Board/Board or use your shortcut - by default ctrl+option+command+L)
-## 3. Click on "Preferences"
-## 4. Setup the photographers' name.
-## 5. Click on "SAVE"
+## 1. Start **Capture One**  
+## 2. Start **BOARD**  
+Go to **Script menu > Board > Board** or use your shortcut (default: `ctrl + option + command + L`).  
+## 3. Click on "Preferences"  
+## 4. Set up the photographer's name  
+## 5. Click on "SAVE"  
 
-## 6. Check the settings of your board:
+## 6. Check the settings of your board:  
 
-![Screenshot of the main interface](https://github.com/Igrekess/BOARD/blob/main/imgs/MainBoard_Colored.png)
+![Screenshot of the main interface](https://github.com/Igrekess/BOARD/blob/main/imgs/MainBoard_Colored.png)  
 
-**Choose Photoshop**
+## **Choose Photoshop**  
 
-### 1. Board size & color:
+### 1. Board size & color:  
 
-a. Choose the unit (px, in, cm, mm). 
-> By default: pixel
+a. Choose the unit (`px`, `in`, `cm`, `mm`).  
+> **Default:** `px`  
 
-b. Set resolution in DPI. 
-> by default: 300dpi
+b. Set the resolution in DPI.  
+> **Default:** `300 dpi`  
 
-c. Option to add a Drop Zone. 
-> by default: unchecked
+c. Option to add a Drop Zone.  
+> **Default:** `unchecked`  
 
-d. Set the board dimensions (Width & Height)according to the unit you choose. 
->  By default: 7680x4320 for a 8k board (if there is a drop zone, it will add extra dimension) 
+d. Set the board dimensions (Width & Height) according to the chosen unit.  
+> **Default:** `7680x4320` for an 8K board (if a Drop Zone is enabled, extra space will be added).  
 
-e. Configure layout and margin colors in hexadecimal. 
-> by default a dark gray for the Layout 202020, and white for the border inside the cells.
+e. Configure layout and margin colors in hexadecimal.  
+> **Default:** `Dark gray (#202020)` for the layout and `white` for the borders inside the cells.  
 
+### 2. Size of the cells:  
 
-### 2. Size of the cells:
+**These sizes will be adapted to maintain the same ratio while fitting the board size.**  
 
+a. Select from predefined presets or choose **"Custom..."** to create a custom setup.  
+> **Default:** `"Custom..."`  
 
-**Those sizes will be adapted to keep the same ratio but fit the board size.**
+b. Define a custom setup:  
+ * Choose the unit for the cells (`px`, `in`, `cm`, `mm`).  
+> **Default:** `mm`  
+ * Select the board layout type: **Spread** or **Single**.  
+> **Default:** `Spread`  
+ * Define the width and height of a cell. The width represents the total width; for a **spread**, you need to double the size of a page.  
+> **Default:** `800x500` for a `4:5` ratio cell.  
 
-a. Select from pre-defined presets or choose "custom..." to create a custom setup
-> by default: "custom..." 
+### 3. Overlay above each cell (optional):  
 
-b. Define a custom setup:
- * Choose the unit for the cells (px,in,cm,mm)
-> by default: mm
- * Define the type of board layout between Spread and Single
-> by default: Spread
- * Define width and height for a cells. The width is the total width, for a spread you have to double the size of a page. 
-> by default: 800x500 for 4X5 ratio cell. 
+a. To apply the same overlay above each cell:  
+ * Select an overlay file with the same dimensions as a cell.  
+   Supported formats: `png`, `tiff`, `psd`, `psb`.  
 
-### 3. Overlay above each cell (optional):
+b. To apply different overlays above each cell:  
+ * Select a folder containing the correctly sized overlay files.  
+   Supported formats: `png`, `tiff`, `psd`, `psb`.  
 
-a. if you want to set up the same overlay above each cell:
- * select an overlay file with the dimension of a cell. Supported format : png, tiff, psd, psb.
+> **Default:** `Empty`  
 
-b. if you want to setup different overlays above each cell:
- * select a folder with the overlay files at the right dimension. Supported format : pgn, tiff, psd, psb.
+### 4. Number of cells:  
 
-> by default: empty
+a. Define the number of columns in the board.  
+> **Default:** `4`  
 
-### 4. Number of cells:
+b. Define the number of rows in the board.  
+> **Default:** `3`  
 
-a. Define the number of column(s) you want in the board
-> by default: 4
+c. Enable Photoshop guide lines in the board.  
+> **Default:** `unchecked`  
 
-b. Define the number of row(s) you want in the board
-> by default: 3
+### 5. Borders inside cells and spacing between cells:  
 
-c. Check if you want photoshop guide lines in the board.
-> by default: unchecked
+**These sizes will be adapted to maintain the same ratio while fitting the board size.**  
 
-### 5. Border inside cells and spacing between cells:**
+a. Define the space between each cell in **Spacing Size**.  
+> **Default:** `40`  
 
-**Those sizes will be adapted to keep the same ratio but fit the board size.**
+b. Define the size of the borders inside each cell.  
+> **Default:** `20`  
 
-a. Define the space between each cell in Spacing Size
-> by default: 40
+c. Choose the unit for spacing and borders.  
+> **Default:** `mm`  
 
-b. Define the size of the borders inside each cell
->by default: 20
+### 6. Baseline for the board:  
 
-c. Define the unit for the spacing and the borders
-> by default: mm
+a. Define the baseline displayed in the bottom right corner of the board.  
+> **Default:**  
+   `[Photographer:]` + `[Name set in Preferences]` + `[Current Date]` + `[Session or Catalog Name]`  
 
-### 6. Baseline for the board:
+> If the session name consists of three parts separated by an underscore (`XXX_YYYYYY_ZZZZZ`), BOARD will use the third part (`ZZZZZ`) instead of the full session name.  
+> The baseline will then be formatted as:  
+   `[Photographer:]` + `[Name set in Preferences]` + `[Current Date]` + `[ZZZZZ]`.  
 
-a. Define the baseline that will be put on the bottom right corner of the board.
-> by default the baseline will be formated with 
-[Photographer :] + [Name define in preferences] + [date of the day] + [name of the session or catalog]
+b. Choose the size of the baseline text.  
+> **Default:** `12`  
 
-> if session name is set in three part separated with an underscore ( XXX_YYYYYY_ZZZZZ for example) BOARD will take the third part instead of the full name of the session, so the baseline will be : [Photographer :] + [Name define in preferences] + [date of the day] + [ZZZZZ]
+### 7. Logo for the board (optional):  
 
-b. Choose the size for the baseline
-> by default: 12
+a. Select a folder to disable the option.  
 
-### 7. Logo for the board (optional)
+b. Select a supported file to place a logo in the top left corner of the board.  
+> **Default:** `Documents folder (option disabled).`  
 
-a. Select a folder to disable the option
+### 8. Save with the name:  
 
-b. Select a supported file to place a logo on the top left corner of the board.
-> by default: the folder document, option is disabled.
+a. Define the name of the `psb` or `indd` board you are about to create.  
+> **Default:** **BOARD** will use the session or catalog name.  
+> Example: If your session or catalog name is **"MYSESSION"**, the board file will be named **"BOARD_MYSESSION.psb"** or **"BOARD_MYSESSION.indd"**.  
 
-### 8. Save with the name:
+### 9. Save to the folder:  
 
-a. Define the name of the psb or the indd board you're about to create
-> By default **BOARD** will use the name of the session or the catalog to define the name of the board psb or indd. If your session or catalog name is "MYSESSION", the psb or indd will be named by default "BOARD_MYSESSION" 
-
-### 9. Save to the folder:
-
-a. Define the folder where you want to save the board your about to create.
-> By default: in the folder of the session, or in documents for a catalog.
+a. Define the folder where the board will be saved.  
+> **Default:**  
+   - **For a session:** The board is saved in the session folder.  
+   - **For a catalog:** The board is saved in the `Documents` folder.  
