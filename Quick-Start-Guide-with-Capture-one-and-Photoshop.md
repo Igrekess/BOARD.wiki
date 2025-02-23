@@ -1,7 +1,8 @@
 # Quick Start Guide
 
 ### 1. Start **Capture One**
-### 2. Start **BOARD** (script menu/Board/Board or use your shortcut - by default ctrl+option+command+L)
+### 2. Start **BOARD** 
+Script menu/Board/Board or use your shortcut - by default ctrl+option+command+L)
 ### 3. Click on "Preferences"
 ### 4. Setup the photographers' name.
 ### 5. Click on "SAVE"
