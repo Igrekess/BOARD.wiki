@@ -28,20 +28,23 @@ d. Set the board dimensions (Width & Height)according to the unit you choose.
 >  By default: 7680x4320 for a 8k board (if there is a drop zone, it will add extra dimension) 
 
 e. Configure layout and margin colors in hexadecimal. 
-> by defult a dark gray for the Layout 202020, and white for the border inside the cells.
+> by default a dark gray for the Layout 202020, and white for the border inside the cells.
 
 
 **2. Size of the cells:**
+
+
+**Those sizes will be adapted to keep the same ratio but fit the board size.**
 
 a. Select from pre-defined presets or choose "custom..." to create a custom setup
 > by default: "custom..." 
 
 b. Define a custom setup:
  * Choose the unit for the cells (px,in,cm,mm)
-> by default: milimeters
+> by default: mm
  * Define the type of board layout between Spread and Single
 > by default: Spread
- * Define width and height for a cells. The width is the total width, for a spread you have to double the size of a page. Board will calculate the optimal size to fit all the board with the number of cell asked and by keeping the ratio set up in widht and height.
+ * Define width and height for a cells. The width is the total width, for a spread you have to double the size of a page. 
 > by default: 800x500 for 4X5 ratio cell. 
 
 **3. Overlay above each cell(optional):**
@@ -66,6 +69,17 @@ c. Check if you want photoshop guide lines in the board.
 > by default: unchecked
 
 **5. Border inside cells and spacing between cells:**
+
+**Those sizes will be adapted to keep the same ratio but fit the board size.**
+
+a. Define the space between each cell in Spacing Size
+> by default: 40
+
+b. Define the size of the borders inside each cell
+>by default: 20
+
+c. Define the unit for the spacing and the borders
+> by default: mm
 
 **6. Baseline for the board:**
 
