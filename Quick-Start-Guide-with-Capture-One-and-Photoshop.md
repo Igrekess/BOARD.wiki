@@ -2,9 +2,12 @@
 
 ## 1. Start **Capture One**  
 ## 2. Start **BOARD**  
-Go to **Script menu > Board > Board** or use your shortcut (default: `ctrl + option + command + L`).  
+In Capture One, go to **Script menu > Board > Board** or use your shortcut (default: `ctrl + option + command + L`).  
 ## 3. Click on "Preferences"  
-## 4. Set up the photographer's name  
+## 4. Set up the photographer's name
+
+![Screenshot of board preferences window](https://github.com/Igrekess/BOARD/blob/main/imgs/BoardPreferences.png)  
+
 ## 5. Click on "SAVE"  
 
 ## 6. Check the settings of your board 
