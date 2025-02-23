@@ -1,7 +1,7 @@
 # Quick Start Guide
 
 ## Basic Workflow Principle:
-- Create a new contact sheet in InDesign or Photoshop using **BOARD**.  
+- Create a new contact sheet in Photoshop using **BOARD**.  
 - Select one or multiple variants in Capture One and use **BOARDing** to export them into the previously created contact sheet.  
 
 # Step by step guide
@@ -112,7 +112,7 @@ b. Select a supported file to place a logo in the top left corner of the board.
 
 ### 8. Save with the name  
 
-a. Define the name of the `psb` or `indd` board you are about to create.  
+a. Define the name of the `psb` board you are about to create.  
 > **Default:** **BOARD** will use the session or catalog name.  
 > Example: If your session or catalog name is **"MYSESSION"**, the board file will be named **"BOARD_MYSESSION.psb"** or **"BOARD_MYSESSION.indd"**.  
 
@@ -123,4 +123,25 @@ a. Define the folder where the board will be saved.
    - **For a session:** The board is saved in the session folder.  
    - **For a catalog:** The board is saved in the `Documents` folder.  
 
-### 10. Click on "Create a New Board"
+### 10. Click on "Create a New Board"  
+Photoshop will automatically start if it is not already open, and a new board will be created.  
+
+At the end of the process, a window will appear:  
+- Click **"Save"** if you are satisfied with the result.  
+- Click **"Modify"** to adjust the settings.  
+- Click **"Cancel"** to terminate the process and close the Photoshop document without saving.  
+
+
+## You have finish your first BOARD. Congratulation !
+
+# IMPORTING PHOTOS INTO YOUR BOARD:
+
+### 1. In Capture One, select one or multiple variants.  
+
+### 2. In Capture One, go to **Script menu > BOARD > BOARDing** or use your shortcut (default: `ctrl + option + command + D`).  
+
+a. **BOARDing** will process the selected file(s) using the recipe named **"BOARD"**.  
+> **Default output location:** `output folder/BOARD_JPEG`  
+
+b. **BOARDing** will import the processed file(s) into the Photoshop board.  
+> **By default, BOARDing will locate the first empty cell and place the file(s) there.**  
