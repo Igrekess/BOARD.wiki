@@ -11,10 +11,19 @@
 - Adobe Photoshop (Recommended: CC 2022 or later)
 - Adobe InDesign (Recommended: CC 2022 or later)
 
-### Minimum Hardware Configuration
-- Processor: Intel Core i5 / Apple M1
-- RAM: 8 GB (16 GB recommended)
-- Disk Space: 2 GB free
+### System Requirements:
+**Minimum:**
+* macOS 10.15 (Catalina) or later
+* Intel Core i7 processor
+* 16GB RAM
+* 1GB available disk space
+
+**Recommended:**
+* macOS 14.0 (Sonoma) or later
+* Apple Silicon (M1 or later)
+* 32GB RAM
+* SSD storage with 1GB available space
+
 
 ## Installation Steps
 
