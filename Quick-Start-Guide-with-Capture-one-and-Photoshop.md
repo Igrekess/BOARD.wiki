@@ -13,7 +13,7 @@ Script menu/Board/Board or use your shortcut - by default ctrl+option+command+L)
 
 **Choose Photoshop**
 
-**1. Board size & color:**
+### 1. Board size & color:
 
 a. Choose the unit (px, in, cm, mm). 
 > By default: pixel
@@ -31,7 +31,7 @@ e. Configure layout and margin colors in hexadecimal.
 > by default a dark gray for the Layout 202020, and white for the border inside the cells.
 
 
-**2. Size of the cells:**
+### 2. Size of the cells:
 
 
 **Those sizes will be adapted to keep the same ratio but fit the board size.**
@@ -47,7 +47,7 @@ b. Define a custom setup:
  * Define width and height for a cells. The width is the total width, for a spread you have to double the size of a page. 
 > by default: 800x500 for 4X5 ratio cell. 
 
-**3. Overlay above each cell(optional):**
+### 3. Overlay above each cell(optional):
 
 a. if you want to set up the same overlay above each cell:
  * select an overlay file with the dimension of a cell. Supported format : png, tiff, psd, psb.
@@ -57,7 +57,7 @@ b. if you want to setup different overlays above each cell:
 
 > by default: empty
 
-**4. Number of cells:**
+### 4. Number of cells:
 
 a. Define the number of column(s) you want in the board
 > by default: 4
@@ -68,7 +68,7 @@ b. Define the number of row(s) you want in the board
 c. Check if you want photoshop guide lines in the board.
 > by default: unchecked
 
-**5. Border inside cells and spacing between cells:**
+### 5. Border inside cells and spacing between cells:**
 
 **Those sizes will be adapted to keep the same ratio but fit the board size.**
 
@@ -81,12 +81,12 @@ b. Define the size of the borders inside each cell
 c. Define the unit for the spacing and the borders
 > by default: mm
 
-**6. Baseline for the board:**
+### 6. Baseline for the board:
 
-**7. Logo for the board(optional)**
+### 7. Logo for the board(optional)
 
-**8. Save with the name:**
+### 8. Save with the name:
 
 > By default **BOARD** will use the name of the session or the catalog to define the name of the board psb or indd. If your session or catalog name is "MYSESSION", the psb or indd will be named by default "BOARD_MYSESSION" 
 
-**9. Save to the folder:**
+### 9. Save to the folder:
