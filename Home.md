@@ -4,6 +4,8 @@
 
 BOARD is a tool designed to simplify and optimize professional photographers' workflows, particularly those using Capture One, Photoshop, and InDesign.
 
+[Quick Start Guide](https://github.com/Igrekess/BOARD/wiki/Quick-Start-Guide-with-Capture-one-and-Photoshop)
+
 ![An example of a photoshot board](https://github.com/Igrekess/BOARD/blob/main/imgs/demo_board.png)
 
 ## Key Features
