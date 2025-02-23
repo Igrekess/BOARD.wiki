@@ -1,4 +1,4 @@
-# Getting Started with BOARD
+# BOARD Installation
 
 ## System Requirements
 
