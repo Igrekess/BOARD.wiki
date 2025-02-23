@@ -9,22 +9,40 @@ Script menu/Board/Board or use your shortcut - by default ctrl+option+command+L)
 
 ### 6. Check the settings of your board:
 
+![Screenshot of the main interface](https://github.com/Igrekess/BOARD/blob/main/imgs/MainBoard_Colored.png)
+
 **Choose Photoshop**
 
 **1. Board size & color:**
-* Choose the unit (px, in, cm, mm).
-* Set resolution in DPI.
-* Option to add a Drop Zone.
-* Set the board dimensions (Width & Height)according to the unit you choose. If there is a drop zone, it will add extra dimension.
-* Configure layout and margin colors in hexadecimal.
+
+a. Choose the unit (px, in, cm, mm). 
+> By default pixel
+
+b. Set resolution in DPI. 
+> by default 300dpi
+
+c. Option to add a Drop Zone. 
+> unchecked by default
+
+d. Set the board dimensions (Width & Height)according to the unit you choose. 
+>  By default, 7680x4320 for a 8k board (if there is a drop zone, it will add extra dimension) 
+
+e. Configure layout and margin colors in hexadecimal. 
+> by defult a dark gray for the Layout 202020, and white for the border inside the cells.
 
 
 **2. Size of the cells:**
-*Select from predefined presets or choose "custom..." to create a custom setup
-*Define a custom setup:
-- Choose the unit for the cells (px,in,cm,mm)
-- Define the type of board layout between Spread and Single
-- Define width and height for a cells. The widht for spread should be the total width of a double cell. 
+
+a. Select from pre-defined presets or choose "custom..." to create a custom setup
+> "custom..." by default
+
+b. Define a custom setup:
+ * Choose the unit for the cells (px,in,cm,mm)
+> by default mm
+ * Define the type of board layout between Spread and Single
+> by default Spread
+ * Define width and height for a cells. The width is the total width, for a spread you have to double the size of a page.
+> by default 800x500 for 4X5 ratio cell. 
 
 **3. Overlay above each cell(optional):**
 
