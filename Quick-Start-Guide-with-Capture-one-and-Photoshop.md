@@ -9,7 +9,7 @@ Script menu/Board/Board or use your shortcut - by default ctrl+option+command+L)
 
 ### 6. Check the settings of your Board:
 
-**Choose between InDesign and Photoshop**
+**Choose Photoshop**
 
 **1. Board size & color:**
 
