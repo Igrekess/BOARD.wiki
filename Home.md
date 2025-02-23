@@ -2,7 +2,7 @@
 
 ![BOARD Logo](path_to_logo.png)
 
-BOARD is a revolutionary tool designed to simplify and optimize professional photographers' workflows, particularly those using Capture One, Photoshop, and InDesign.
+BOARD is a tool designed to simplify and optimize professional photographers' workflows, particularly those using Capture One, Photoshop, and InDesign.
 
 ## Key Features
 - 📸 Automatic layout creation for contact sheets
