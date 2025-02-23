@@ -47,7 +47,7 @@ b. Define a custom setup:
  * Define width and height for a cells. The width is the total width, for a spread you have to double the size of a page. 
 > by default: 800x500 for 4X5 ratio cell. 
 
-### 3. Overlay above each cell(optional):
+### 3. Overlay above each cell (optional):
 
 a. if you want to set up the same overlay above each cell:
  * select an overlay file with the dimension of a cell. Supported format : png, tiff, psd, psb.
@@ -83,10 +83,28 @@ c. Define the unit for the spacing and the borders
 
 ### 6. Baseline for the board:
 
-### 7. Logo for the board(optional)
+a. Define the baseline that will be put on the bottom right corner of the board.
+> by default the baseline will be formated with 
+[Photographer :] + [Name define in preferences] + [date of the day] + [name of the session or catalog]
+
+> if session name is set in three part separated with an underscore ( XXX_YYYYYY_ZZZZZ for example) BOARD will take the third part instead of the full name of the session, so the baseline will be : [Photographer :] + [Name define in preferences] + [date of the day] + [ZZZZZ]
+
+b. Choose the size for the baseline
+> by default: 12
+
+### 7. Logo for the board (optional)
+
+a. Select a folder to disable the option
+
+b. Select a supported file to place a logo on the top left corner of the board.
+> by default: the folder document, option is disabled.
 
 ### 8. Save with the name:
 
+a. Define the name of the psb or the indd board you're about to create
 > By default **BOARD** will use the name of the session or the catalog to define the name of the board psb or indd. If your session or catalog name is "MYSESSION", the psb or indd will be named by default "BOARD_MYSESSION" 
 
 ### 9. Save to the folder:
+
+a. Define the folder where you want to save the board your about to create.
+> By default: in the folder of the session, or in documents for a catalog.
