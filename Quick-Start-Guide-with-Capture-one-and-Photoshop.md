@@ -13,7 +13,7 @@ Go to **Script menu > Board > Board** or use your shortcut (default: `ctrl + opt
 
 ## **Choose Photoshop**  
 
-### 1. Board size & color:  
+### 1. Board size & color  
 
 a. Choose the unit (`px`, `in`, `cm`, `mm`).  
 > **Default:** `px`  
@@ -30,7 +30,7 @@ d. Set the board dimensions (Width & Height) according to the chosen unit.
 e. Configure layout and margin colors in hexadecimal.  
 > **Default:** `Dark gray (#202020)` for the layout and `white` for the borders inside the cells.  
 
-### 2. Size of the cells:  
+### 2. Size of the cells  
 
 **These sizes will be adapted to maintain the same ratio while fitting the board size.**  
 
@@ -45,7 +45,7 @@ b. Define a custom setup:
  * Define the width and height of a cell. The width represents the total width; for a **spread**, you need to double the size of a page.  
 > **Default:** `800x500` for a `4:5` ratio cell.  
 
-### 3. Overlay above each cell (optional):  
+### 3. Overlay above each cell (optional) 
 
 a. To apply the same overlay above each cell:  
  * Select an overlay file with the same dimensions as a cell.  
@@ -57,7 +57,7 @@ b. To apply different overlays above each cell:
 
 > **Default:** `Empty`  
 
-### 4. Number of cells:  
+### 4. Number of cells  
 
 a. Define the number of columns in the board.  
 > **Default:** `4`  
@@ -68,7 +68,7 @@ b. Define the number of rows in the board.
 c. Enable Photoshop guide lines in the board.  
 > **Default:** `unchecked`  
 
-### 5. Borders inside cells and spacing between cells:  
+### 5. Borders inside cells and spacing between cells  
 
 **These sizes will be adapted to maintain the same ratio while fitting the board size.**  
 
@@ -81,7 +81,7 @@ b. Define the size of the borders inside each cell.
 c. Choose the unit for spacing and borders.  
 > **Default:** `mm`  
 
-### 6. Baseline for the board:  
+### 6. Baseline for the board  
 
 a. Define the baseline displayed in the bottom right corner of the board.  
 > **Default:**  
@@ -94,20 +94,20 @@ a. Define the baseline displayed in the bottom right corner of the board.
 b. Choose the size of the baseline text.  
 > **Default:** `12`  
 
-### 7. Logo for the board (optional):  
+### 7. Logo for the board (optional)  
 
 a. Select a folder to disable the option.  
 
 b. Select a supported file to place a logo in the top left corner of the board.  
 > **Default:** `Documents folder (option disabled).`  
 
-### 8. Save with the name:  
+### 8. Save with the name  
 
 a. Define the name of the `psb` or `indd` board you are about to create.  
 > **Default:** **BOARD** will use the session or catalog name.  
 > Example: If your session or catalog name is **"MYSESSION"**, the board file will be named **"BOARD_MYSESSION.psb"** or **"BOARD_MYSESSION.indd"**.  
 
-### 9. Save to the folder:  
+### 9. Save to the folder  
 
 a. Define the folder where the board will be saved.  
 > **Default:**  
