@@ -4,6 +4,8 @@
 - Create a new contact sheet in InDesign or Photoshop using **BOARD**.  
 - Select one or multiple variants in Capture One and use **BOARDing** to export them into the previously created contact sheet.  
 
+# Step by step 
+
 ## 1. Start **Capture One**  
 ## 2. Start **BOARD**  
 In Capture One, go to **Script menu > BOARD > BOARD** or use your shortcut (default: `ctrl + option + command + L`).  
@@ -120,3 +122,5 @@ a. Define the folder where the board will be saved.
 > **Default:**  
    - **For a session:** The board is saved in the session folder.  
    - **For a catalog:** The board is saved in the `Documents` folder.  
+
+### 10. Click on "Create a New Board"
