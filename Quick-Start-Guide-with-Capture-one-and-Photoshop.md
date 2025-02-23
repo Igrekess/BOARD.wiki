@@ -1,13 +1,13 @@
 # Quick Start Guide
 
-### 1. Start **Capture One**
-### 2. Start **BOARD** 
+## 1. Start **Capture One**
+## 2. Start **BOARD** 
 Script menu/Board/Board or use your shortcut - by default ctrl+option+command+L)
-### 3. Click on "Preferences"
-### 4. Setup the photographers' name.
-### 5. Click on "SAVE"
+## 3. Click on "Preferences"
+## 4. Setup the photographers' name.
+## 5. Click on "SAVE"
 
-### 6. Check the settings of your board:
+## 6. Check the settings of your board:
 
 ![Screenshot of the main interface](https://github.com/Igrekess/BOARD/blob/main/imgs/MainBoard_Colored.png)
 
