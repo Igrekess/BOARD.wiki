@@ -25,6 +25,7 @@ BOARD is a revolutionary tool designed to simplify and optimize professional pho
 
 ## Current Version
 **Version:** 0.9.95 Beta
+
 **Last Updated:** February 2025
 
 ## Support
