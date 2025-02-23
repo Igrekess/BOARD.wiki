@@ -140,6 +140,8 @@ At the end of the process, a window will appear:
 
 ## You have finish your first BOARD. Congratulation !
 
+![An example of an empty board made with photoshop](https://github.com/Igrekess/BOARD/blob/main/imgs/BOARD_DEMO.png)
+
 # IMPORTING PHOTOS INTO YOUR BOARD:
 
 ### 1. In Capture One, select one or multiple variants.  
