@@ -1,5 +1,11 @@
 # Quick Start Guide
 
+## Basic Workflow:
+- Create a new contact sheet with InDesign or Photoshop by using **BOARD**.  
+- Select one or multiple variants in Capture One and use **BOARDing** to export them into the previously created contact sheet.  
+
+
+
 ## 1. Start **Capture One**  
 ## 2. Start **BOARD**  
 In Capture One, go to **Script menu > BOARD > BOARD** or use your shortcut (default: `ctrl + option + command + L`).  
