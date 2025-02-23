@@ -2,7 +2,7 @@
 
 ## 1. Start **Capture One**  
 ## 2. Start **BOARD**  
-In Capture One, go to **Script menu > Board > Board** or use your shortcut (default: `ctrl + option + command + L`).  
+In Capture One, go to **Script menu > BOARD > BOARD** or use your shortcut (default: `ctrl + option + command + L`).  
 ## 3. Click on "Preferences"  
 ## 4. Set up the photographer's name
 
