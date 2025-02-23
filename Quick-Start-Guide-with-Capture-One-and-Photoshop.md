@@ -16,6 +16,8 @@ In Capture One, go to **Script menu > BOARD > BOARD**
 
 ## 4. Set up the photographer's name
 
+You can leave the other options for now...
+
 ![Screenshot of board preferences window](https://github.com/Igrekess/BOARD/blob/main/imgs/BoardPreferences.png)  
 
 ## 5. Click on "SAVE"  
