@@ -18,7 +18,7 @@
 
 ## Installation Steps
 
-### 1. Download
+### Download
 1. Visit the [GitHub Releases page](https://github.com/your-username/BOARD/releases)
 2. Download the latest `.dmg` file for your system
 
@@ -49,6 +49,15 @@
 3. Set proper permissions:
     ```bash
     chmod -R 755 ~/Library/Scripts/Capture\ One\ Scripts/BOARD.app
+
+4. Setup your shortcuts
+* Open **System Preferences** and go to **Keyboard**.
+* Select the **Shortcuts tab**, then click on **App Shortcuts** in the sidebar.
+* Click the **+** button to add a new shortcut.
+* In the Application dropdown, select your version of **Capture One**.
+* In the Menu **Title field**, type the exact name of the menu command you want to assign a shortcut to (e.g., "BOARD" & "BOARDing").
+* In the **Keyboard Shortcut field**, press the key combination you’d like to use.
+* Click **Add** to save the shortcut.
 
 ### 3. First Launch
 1. Open BOARD.app from your Applications folder of from capture one script menu
