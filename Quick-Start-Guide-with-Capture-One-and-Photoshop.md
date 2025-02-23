@@ -7,9 +7,13 @@
 # Step by step guide
 
 ## 1. Start **Capture One**  
+
 ## 2. Start **BOARD**  
-In Capture One, go to **Script menu > BOARD > BOARD** or use your shortcut (default: `ctrl + option + command + L`).  
+In Capture One, go to **Script menu > BOARD > BOARD** 
+> or use your shortcut (default: `ctrl + option + command + L`).
+ 
 ## 3. Click on "Preferences"  
+
 ## 4. Set up the photographer's name
 
 ![Screenshot of board preferences window](https://github.com/Igrekess/BOARD/blob/main/imgs/BoardPreferences.png)  
@@ -138,7 +142,8 @@ At the end of the process, a window will appear:
 
 ### 1. In Capture One, select one or multiple variants.  
 
-### 2. In Capture One, go to **Script menu > BOARD > BOARDing** or use your shortcut (default: `ctrl + option + command + D`).  
+### 2. In Capture One, go to **Script menu > BOARD > BOARDing** 
+> or use your shortcut (default: `ctrl + option + command + D`).  
 
 a. **BOARDing** will process the selected file(s) using the recipe named **"BOARD"**.  
 > **Default output location:** `output folder/BOARD_JPEG`  
