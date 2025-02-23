@@ -18,18 +18,18 @@ BOARD is a revolutionary tool designed to simplify and optimize professional pho
 - 📊 Complete layout control
 
 ## Quick Links
-- [Getting Started](/wiki/Getting-Started)
-- [Installation](/wiki/Installation)
-- [User Guide](/wiki/Basic-Usage)
-- [License Information](/wiki/Licensing)
+- [Getting Started](https://github.com/Igrekess/BOARD/wiki/Getting-Started)
+- [Installation](https://github.com/Igrekess/BOARD/wiki/Installation)
+- [User Guide](https://github.com/Igrekess/BOARD/wiki/Basic-Usage)
+- [License Information](https://github.com/Igrekess/BOARD/wiki/Licensing)
 
 ## Current Version
 **Version:** 0.9.95 Beta
 **Last Updated:** February 2025
 
 ## Support
-- [Documentation](/wiki)
-- [Report an Issue](https://github.com/your-username/BOARD/issues)
+- [Documentation](https://github.com/Igrekess/BOARD/wiki)
+- [Report an Issue](https://github.com/Igrekess/BOARD/issues)
 - [Community Forum](https://your-forum-link)
 
 ## License
